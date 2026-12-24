@@ -1,0 +1,31 @@
+name: Feature
+description: 提交有明确用户价值和验收边界的新能力建议。
+title: ""
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 用户问题
+      description: 说明目标用户、使用场景和当前能力缺口。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议行为
+      description: 描述期望新增或改变的行为，以及必要的配置或接口变化。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收条件
+      description: 说明如何验证功能、边界条件和失败路径。
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影响与兼容性
+      description: 说明对现有用户、权限、数据、发布和市场索引的影响。

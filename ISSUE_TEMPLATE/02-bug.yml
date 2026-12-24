@@ -1,0 +1,33 @@
+name: Bug
+description: 提交可复现的实际行为与预期行为偏差。
+title: ""
+labels: []
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      description: 描述观察到的现象、错误信息和影响；不要粘贴凭据或未脱敏日志。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      description: 说明在没有缺陷时应发生什么，以及判断依据。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 给出最小复现流程、输入、命令和触发条件。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息
+      description: 填写仓库、包版本、commit、操作系统、运行时和客户端版本。
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+name: Spike
+description: 提交有投入上限、以获取结论或降低不确定性为目标的研究任务。
+title: ""
+labels: []
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 研究问题
+      description: 说明需要回答的问题，以及结论将支持哪项决策。
+    validations:
+      required: true
+  - type: textarea
+    id: timebox
+    attributes:
+      label: 投入上限
+      description: 给出时间、人力或实验次数上限，达到上限后必须输出结论。
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: 实验方法
+      description: 列出最小实验、数据来源、成功信号和停止条件。
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: 预期输出
+      description: 说明需要保留的记录、结论、局限和后续建议。

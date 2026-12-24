@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 支持与问题分类
+    url: https://github.com/McpTier/.github/blob/main/SUPPORT.md
+    about: 不确定使用哪个模板时，先查看支持说明。
+  - name: 安全报告
+    url: https://github.com/McpTier/.github/blob/main/SECURITY.md
+    about: 漏洞、凭据泄露、恶意行为和越权请私密报告。
