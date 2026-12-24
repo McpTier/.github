@@ -19,7 +19,7 @@
 | --- | --- |
 | [mcptier-gov](https://github.com/McpTier/mcptier-gov) | 治理规范、受管模板、可信检查和自动化服务 |
 | [mcptier-market](https://github.com/McpTier/mcptier-market) | MCP 市场索引和注册元数据 |
-| [browser-mcp](https://github.com/McpTier/browser-mcp) | 浏览器自动化 MCP 服务 |
+| [browser-mcp](https://github.com/McpTier/browser-mcp) | 浏览器自动化 MCP 服务的协议与发布基线（当前为不联网占位实现） |
 | [minimaxcode-mcp](https://github.com/McpTier/minimaxcode-mcp) | MiniMax Code 能力接入 |
 | [stepcode-mcp](https://github.com/McpTier/stepcode-mcp) | StepCode 能力接入 |
 
